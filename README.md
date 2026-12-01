@@ -36,7 +36,15 @@ I found the General C# Resources and part of the Math: https://docs.google.com/d
 ### W8
 1. The old code was basing the forward and backward off of the Vector rather than transforming it.
 
+### W10
+Basically I plan on making my rarity system in an Enum, where I have Common, Uncommon, and Rare. Each one will have a point value assigned that can go onto the total, and can be linked to certain color boxes that correlate to the rarity. As well, the VFX might change based on the rarity of the box hit (?). (My diagram is very rugged)
+[Rarity Diagram.pdf](https://github.com/user-attachments/files/35651289/Rarity.Diagram.pdf)
 
+
+In Class Work Done:
+- Set up the enum rarities (vs a list)
+- Fixed an animation error I had with the cat landing and not properly touching the ground (was NOT an isGrounded error)
+- Started messing with VFX, got a better understanding (I think)
 
 ## Open-Source Assets
 ### W1
